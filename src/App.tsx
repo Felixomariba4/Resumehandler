@@ -308,9 +308,16 @@ export default function App() {
           <button
             type="button"
             onClick={() => handleSelectTab('editorial')}
-            className="shrink-0 whitespace-nowrap text-[14.5px] font-bold tracking-[0.04em] text-[#09090B] transition-colors hover:text-[#0D9488]"
+            className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap text-[14.5px] font-bold tracking-[0.04em] text-[#09090B] transition-colors hover:text-[#0D9488]"
           >
-            RESUME <span className="text-[#0D9488]">HANDLER</span>
+            <img
+              src="/logo.png"
+              alt="RESUME HANDLER logo"
+              className="h-7 w-7 shrink-0 rounded-[7px] object-cover"
+            />
+            <span>
+              RESUME <span className="text-[#0D9488]">HANDLER</span>
+            </span>
           </button>
 
           <nav

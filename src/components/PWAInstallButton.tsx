@@ -42,9 +42,16 @@ export function PWAInstallButton() {
           aria-label="Install RESUME HANDLER"
         >
           <div className="w-full max-w-sm rounded-xl border border-[#E4E4E7] bg-white p-5 shadow-xl">
-            <h3 className="text-[15px] font-bold tracking-[-0.02em] text-[#09090B]">
-              Install RESUME HANDLER
-            </h3>
+            <div className="flex items-center gap-2.5">
+              <img
+                src="/logo.png"
+                alt="RESUME HANDLER"
+                className="h-8 w-8 rounded-[8px] object-cover"
+              />
+              <h3 className="text-[15px] font-bold tracking-[-0.02em] text-[#09090B]">
+                Install RESUME HANDLER
+              </h3>
+            </div>
             {isIOS ? (
               <p className="mt-2 text-[13px] leading-[1.55] text-[#52525B]">
                 1. Tap the <strong>Share</strong> button in Safari.

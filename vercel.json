@@ -5,7 +5,7 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/((?!assets/|sw\\.js|workbox-.*\\.js|manifest\\.webmanifest|registerSW\\.js|icon\\.svg|apple-touch-icon\\.png|pwa-.*\\.png|felix-portrait\\.jpg|felix-omariba-resume\\.html).*)",
+      "source": "/((?!assets/|sw\\.js|workbox-.*\\.js|manifest\\.webmanifest|registerSW\\.js|logo\\.png|icon\\.svg|apple-touch-icon\\.png|pwa-.*\\.png|felix-portrait\\.jpg|felix-omariba-resume\\.html).*)",
       "destination": "/index.html"
     }
   ],
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "source": "/(pwa-.*\\.png|apple-touch-icon\\.png|icon\\.svg)",
+      "source": "/(logo\\.png|pwa-.*\\.png|apple-touch-icon\\.png|icon\\.svg)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]

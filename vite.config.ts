@@ -12,7 +12,7 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['icon.svg', 'apple-touch-icon.png', 'felix-portrait.jpg'],
+        includeAssets: ['logo.png', 'icon.svg', 'apple-touch-icon.png', 'felix-portrait.jpg'],
         manifest: {
           id: '/',
           name: 'RESUME HANDLER',

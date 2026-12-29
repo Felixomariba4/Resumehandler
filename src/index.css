@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-ink: #09090b;
+  --color-muted: #52525b;
+  --color-line: #e4e4e7;
+  --color-surface: #fafafa;
+  --color-accent: #0d9488;
+  --color-accent-dark: #0f766e;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #09090b;
+    background-color: #f4f4f5;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+.resume-paper {
+  width: 210mm;
+  min-height: 297mm;
+  background: #ffffff;
+  color: #09090b;
+  box-shadow: 0 1px 2px rgba(9, 9, 11, 0.04), 0 12px 32px -12px rgba(9, 9, 11, 0.1);
+  border: 1px solid #e4e4e7;
+}
+
+@media (max-width: 840px) {
+  .resume-paper {
+    width: 100%;
+    min-height: auto;
+    box-shadow: 0 1px 2px rgba(9, 9, 11, 0.05);
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0mm;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm !important;
+    height: 297mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-stage {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    min-height: 0 !important;
+    display: block !important;
+  }
+
+  .resume-paper {
+    width: 210mm !important;
+    height: 297mm !important;
+    max-height: 297mm !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+    page-break-after: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
